@@ -1,5 +1,7 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## Name : Arjun M
+## Reg no :26017171
+## DATE:02/11/2026
 ## AIM:
 
 To draw the three orthographic views (Top View, Front 
